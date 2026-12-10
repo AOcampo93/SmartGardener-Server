@@ -254,3 +254,7 @@ npm test
 ```
 
 The tests start the real server on random ports with an in-memory database, connect a pretend node over MQTT, and use a fake AI, so they need no hardware and no API key. They cover pairing, duplicate readings, the rules, the guard, MQTT access between nodes, the AI path and the fallback to the rules.
+
+## License
+
+[GNU AGPL-3.0](LICENSE). You can use, change and share this server. If you change it and let other people use it over a network, you must share your changes under the same license.
