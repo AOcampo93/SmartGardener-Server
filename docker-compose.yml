@@ -1,0 +1,20 @@
+# docker compose up -d
+# Settings come from .env (copy .env.example first). Readings and photos live in the
+# "gardener-data" volume, so they survive rebuilds.
+services:
+  server:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATA_DIR: /data
+    ports:
+      - "${HTTP_PORT:-8080}:${HTTP_PORT:-8080}"
+      - "${MQTT_PORT:-1883}:${MQTT_PORT:-1883}"
+      # - "8883:8883"   # uncomment with MQTT_TLS_PORT=8883 (and mount ./certs below)
+    volumes:
+      - gardener-data:/data
+      # - ./certs:/app/certs:ro
+
+volumes:
+  gardener-data:

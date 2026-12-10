@@ -1,0 +1,21 @@
+{
+  "name": "smartgardener-server",
+  "version": "1.0.0",
+  "description": "Lite server for the SmartGardener node: receives readings from an ESP32, decides with rules or an AI, and sends orders over MQTT.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env src/server.js",
+    "dev": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env --watch src/server.js",
+    "pairing-code": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env scripts/pairing-code.js",
+    "fake-node": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env scripts/fake-node.js",
+    "test": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 \"test/**/*.test.js\""
+  },
+  "dependencies": {
+    "aedes": "^2.1.0",
+    "mqtt": "^5.17.0"
+  }
+}
