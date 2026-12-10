@@ -10,10 +10,12 @@ A small indoor greenhouse that takes care of itself. This repository holds the *
 
 ## Video
 
-[![SmartGardener part 1 on YouTube](https://img.youtube.com/vi/HjnZTu2s9HE/maxresdefault.jpg)](https://youtu.be/HjnZTu2s9HE)
+Watch how the server and the AI gardener work on YouTube (the video shows the full version I run at home; this repository is its lite version):
 
+[![SmartGardener part 2 on YouTube](https://img.youtube.com/vi/T_dFPnqouvY/maxresdefault.jpg)](https://youtu.be/T_dFPnqouvY)
+
+* **Part 2** (the server and the AI gardener): https://youtu.be/T_dFPnqouvY
 * **Part 1** (hardware, circuit and firmware): https://youtu.be/HjnZTu2s9HE
-* **Part 2** (the server and the AI gardener): link coming soon
 
 ## What it does
 
